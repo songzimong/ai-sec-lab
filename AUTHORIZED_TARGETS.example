@@ -1,0 +1,4 @@
+# One host / IP / CIDR per line. Blank lines and # comments are ignored.
+# Only put systems you own or are explicitly authorized to test.
+127.0.0.1
+::1
